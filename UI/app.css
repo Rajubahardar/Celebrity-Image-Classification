@@ -1,0 +1,104 @@
+/* Custom circle image styling */
+.custom-circle-image {
+    width: 150px;
+    height: 150px;
+}
+
+.custom-circle-image img {
+    object-fit: cover;
+}
+
+/* Card wrapper */
+.card-wrapper {
+    margin-bottom: 30px;
+}
+
+/* Error message styling */
+.error {
+    color: #dc3545;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 20px;
+    text-align: center;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 5px;
+}
+
+/* Class table styling */
+#classTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#classTable th {
+    background-color: #28a745;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+
+#classTable td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+#classTable tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Result holder styling */
+#resultHolder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dropzone custom styling */
+.dropzone {
+    border: 2px dashed #0087F7;
+    border-radius: 5px;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.dropzone:hover {
+    border-color: #28a745;
+}
+
+.dropzone .dz-message {
+    margin: 2em 0;
+}
+
+.dropzone .dz-message .note {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+.upload-icon {
+    font-size: 50px;
+    color: #999;
+}
+
+/* Button styling */
+#submitBtn {
+    width: 100%;
+    font-weight: bold;
+    padding: 10px;
+}
+
+#submitBtn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Container spacing */
+.container {
+    margin-top: 30px;
+}
